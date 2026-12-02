@@ -1,5 +1,5 @@
 {
-  "version": "1.5.15",
+  "version": "1.5.16",
   "updated_at": "2026-11-22T10:00:00Z",
   "notes": "ExpensAI data pack v1 — FX rates, merchant aliases, category seeds, and DLT sender mappings. Broadcast-only; no user data is ever sent to this file's host. Bump version on any breaking schema change. v1.4.0: adds Rent, Insurance, Education, Subscriptions, Groceries categories; splits insurer/grocery seeds out of finance_emi/shopping.",
   "fx_rates": {
@@ -4000,7 +4000,10 @@
     {"bank": "Indian Bank", "match": ["indian bank"], "number": "9677633000"},
     {"bank": "Central Bank of India", "match": ["central bank of india"], "number": "9555244442"},
     {"bank": "Indian Overseas Bank", "match": ["indian overseas bank", "iob"], "number": "9210622122"},
-    {"bank": "AU Small Finance Bank", "match": ["au small finance", "au bank"], "number": "18001202586"}
+    {"bank": "AU Small Finance Bank", "match": ["au small finance", "au bank"], "number": "18001202586"},
+    {"bank": "Yes Bank", "match": ["yes bank"], "number": "09223920000"},
+    {"bank": "Union Bank of India", "match": ["union bank of india", "union bank"], "number": "09223008586"},
+    {"bank": "IDBI Bank", "match": ["idbi"], "number": "18008431122"}
   ],
   "sender_mappings": [
     {
