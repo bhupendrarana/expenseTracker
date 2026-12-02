@@ -1,5 +1,5 @@
 {
-  "version": "1.5.13",
+  "version": "1.5.14",
   "updated_at": "2026-11-22T10:00:00Z",
   "notes": "ExpensAI data pack v1 — FX rates, merchant aliases, category seeds, and DLT sender mappings. Broadcast-only; no user data is ever sent to this file's host. Bump version on any breaking schema change. v1.4.0: adds Rent, Insurance, Education, Subscriptions, Groceries categories; splits insurer/grocery seeds out of finance_emi/shopping.",
   "fx_rates": {
@@ -3982,6 +3982,20 @@
     {
       "merchant": "WHSmith",
       "category": "shopping"
+    }
+  ],
+  "balance_enquiry": [
+    {
+      "bank": "State Bank of India",
+      "match": ["state bank of india", "sbi"],
+      "number": "09223766666",
+      "register_number": "917208933148",
+      "register_text": "REG "
+    },
+    {
+      "bank": "HDFC Bank",
+      "match": ["hdfc bank", "hdfc"],
+      "number": "18002703333"
     }
   ],
   "sender_mappings": [
