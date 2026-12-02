@@ -1,5 +1,5 @@
 {
-  "version": "1.5.14",
+  "version": "1.5.15",
   "updated_at": "2026-11-22T10:00:00Z",
   "notes": "ExpensAI data pack v1 — FX rates, merchant aliases, category seeds, and DLT sender mappings. Broadcast-only; no user data is ever sent to this file's host. Bump version on any breaking schema change. v1.4.0: adds Rent, Insurance, Education, Subscriptions, Groceries categories; splits insurer/grocery seeds out of finance_emi/shopping.",
   "fx_rates": {
@@ -3985,18 +3985,22 @@
     }
   ],
   "balance_enquiry": [
-    {
-      "bank": "State Bank of India",
-      "match": ["state bank of india", "sbi"],
-      "number": "09223766666",
-      "register_number": "917208933148",
-      "register_text": "REG "
-    },
-    {
-      "bank": "HDFC Bank",
-      "match": ["hdfc bank", "hdfc"],
-      "number": "18002703333"
-    }
+    {"bank": "State Bank of India", "match": ["state bank of india", "sbi"], "number": "09223766666", "register_number": "917208933148", "register_text": "REG "},
+    {"bank": "HDFC Bank", "match": ["hdfc bank", "hdfc"], "number": "18002703333"},
+    {"bank": "ICICI Bank", "match": ["icici"], "number": "9594612612"},
+    {"bank": "Axis Bank", "match": ["axis"], "number": "18004195959"},
+    {"bank": "Kotak Mahindra Bank", "match": ["kotak"], "number": "18002740110"},
+    {"bank": "Punjab National Bank", "match": ["punjab national bank", "pnb"], "number": "18001802223"},
+    {"bank": "Bank of Baroda", "match": ["bank of baroda", "bob"], "number": "8468001155"},
+    {"bank": "Canara Bank", "match": ["canara"], "number": "8886610360"},
+    {"bank": "IndusInd Bank", "match": ["indusind"], "number": "18002741000"},
+    {"bank": "IDFC FIRST Bank", "match": ["idfc"], "number": "18002700720"},
+    {"bank": "Federal Bank", "match": ["federal bank"], "number": "8431900900", "register_number": "9895088888", "register_text": "ACTBAL "},
+    {"bank": "Bank of India", "match": ["bank of india", "boi"], "number": "9811255430"},
+    {"bank": "Indian Bank", "match": ["indian bank"], "number": "9677633000"},
+    {"bank": "Central Bank of India", "match": ["central bank of india"], "number": "9555244442"},
+    {"bank": "Indian Overseas Bank", "match": ["indian overseas bank", "iob"], "number": "9210622122"},
+    {"bank": "AU Small Finance Bank", "match": ["au small finance", "au bank"], "number": "18001202586"}
   ],
   "sender_mappings": [
     {
