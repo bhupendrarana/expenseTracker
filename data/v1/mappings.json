@@ -1,6 +1,6 @@
 {
-  "version": "1.5.16",
-  "updated_at": "2026-11-22T10:00:00Z",
+  "version": "1.5.17",
+  "updated_at": "2026-12-18T10:00:00Z",
   "notes": "ExpensAI data pack v1 — FX rates, merchant aliases, category seeds, and DLT sender mappings. Broadcast-only; no user data is ever sent to this file's host. Bump version on any breaking schema change. v1.4.0: adds Rent, Insurance, Education, Subscriptions, Groceries categories; splits insurer/grocery seeds out of finance_emi/shopping.",
   "fx_rates": {
     "USD": 83.4,
@@ -3982,6 +3982,30 @@
     {
       "merchant": "WHSmith",
       "category": "shopping"
+    },
+    {
+      "merchant": "Orbgen Tech",
+      "category": "entertainment"
+    },
+    {
+      "merchant": "Eternal Limited",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Kotak General Insur",
+      "category": "insurance"
+    },
+    {
+      "merchant": "Aavin",
+      "category": "groceries"
+    },
+    {
+      "merchant": "YouTube",
+      "category": "entertainment"
+    },
+    {
+      "merchant": "Blink Comme",
+      "category": "groceries"
     }
   ],
   "balance_enquiry": [
