@@ -1,6 +1,6 @@
 {
-  "version": "1.5.17",
-  "updated_at": "2026-12-18T10:00:00Z",
+  "version": "1.5.18",
+  "updated_at": "2026-12-20T14:00:00Z",
   "notes": "ExpensAI data pack v1 — FX rates, merchant aliases, category seeds, and DLT sender mappings. Broadcast-only; no user data is ever sent to this file's host. Bump version on any breaking schema change. v1.4.0: adds Rent, Insurance, Education, Subscriptions, Groceries categories; splits insurer/grocery seeds out of finance_emi/shopping.",
   "fx_rates": {
     "USD": 83.4,
@@ -1580,6 +1580,86 @@
     {
       "pattern": "zomatocybs",
       "canonical": "Zomato"
+    },
+    {
+      "pattern": "bsesrajdhani",
+      "canonical": "BSES Rajdhani"
+    },
+    {
+      "pattern": "bsesyamuna",
+      "canonical": "BSES Yamuna"
+    },
+    {
+      "pattern": "adanitotalgas",
+      "canonical": "Adani Total Gas"
+    },
+    {
+      "pattern": "hpgas",
+      "canonical": "HP Gas"
+    },
+    {
+      "pattern": "indanegas",
+      "canonical": "Indane Gas"
+    },
+    {
+      "pattern": "bharatgas",
+      "canonical": "Bharat Gas"
+    },
+    {
+      "pattern": "guardianpharmacy",
+      "canonical": "Guardian Pharmacy"
+    },
+    {
+      "pattern": "maxhealthcare",
+      "canonical": "Max Healthcare"
+    },
+    {
+      "pattern": "medanta",
+      "canonical": "Medanta"
+    },
+    {
+      "pattern": "metropolishealthcare",
+      "canonical": "Metropolis"
+    },
+    {
+      "pattern": "interglobe",
+      "canonical": "IndiGo"
+    },
+    {
+      "pattern": "airindiaexpress",
+      "canonical": "Air India Express"
+    },
+    {
+      "pattern": "mmt",
+      "canonical": "MakeMyTrip"
+    },
+    {
+      "pattern": "zostel",
+      "canonical": "Zostel"
+    },
+    {
+      "pattern": "ihcl",
+      "canonical": "Taj Hotels"
+    },
+    {
+      "pattern": "indianhotels",
+      "canonical": "Taj Hotels"
+    },
+    {
+      "pattern": "supermarketgrocery",
+      "canonical": "BigBasket"
+    },
+    {
+      "pattern": "avenuesupermart",
+      "canonical": "DMart"
+    },
+    {
+      "pattern": "smartbazaar",
+      "canonical": "Smart Bazaar"
+    },
+    {
+      "pattern": "motherdairy",
+      "canonical": "Mother Dairy"
     }
   ],
   "category_seeds": [
@@ -4005,6 +4085,102 @@
     },
     {
       "merchant": "Blink Comme",
+      "category": "groceries"
+    },
+    {
+      "merchant": "BSES",
+      "category": "utilities"
+    },
+    {
+      "merchant": "BSES Rajdhani",
+      "category": "utilities"
+    },
+    {
+      "merchant": "BSES Yamuna",
+      "category": "utilities"
+    },
+    {
+      "merchant": "IGL",
+      "category": "utilities"
+    },
+    {
+      "merchant": "MGL",
+      "category": "utilities"
+    },
+    {
+      "merchant": "Adani Total Gas",
+      "category": "utilities"
+    },
+    {
+      "merchant": "HP Gas",
+      "category": "utilities"
+    },
+    {
+      "merchant": "Indane Gas",
+      "category": "utilities"
+    },
+    {
+      "merchant": "Indane",
+      "category": "utilities"
+    },
+    {
+      "merchant": "Bharat Gas",
+      "category": "utilities"
+    },
+    {
+      "merchant": "Guardian Pharmacy",
+      "category": "health"
+    },
+    {
+      "merchant": "Fortis",
+      "category": "health"
+    },
+    {
+      "merchant": "Max Healthcare",
+      "category": "health"
+    },
+    {
+      "merchant": "Medanta",
+      "category": "health"
+    },
+    {
+      "merchant": "Metropolis Healthcare",
+      "category": "health"
+    },
+    {
+      "merchant": "Interglobe Aviation",
+      "category": "travel"
+    },
+    {
+      "merchant": "Air India Express",
+      "category": "travel"
+    },
+    {
+      "merchant": "Zostel",
+      "category": "travel"
+    },
+    {
+      "merchant": "IHCL",
+      "category": "travel"
+    },
+    {
+      "merchant": "Indian Hotels",
+      "category": "travel"
+    },
+    {
+      "merchant": "Supermarket Grocery",
+      "category": "groceries"
+    },
+    {
+      "merchant": "Avenue Supermarts",
+      "category": "groceries"
+    },
+    {
+      "merchant": "Smart Bazaar",
+      "category": "groceries"
+    },
+    {
+      "merchant": "Mother Dairy",
       "category": "groceries"
     }
   ],
