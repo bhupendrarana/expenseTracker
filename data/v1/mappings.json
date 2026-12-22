@@ -1,6 +1,6 @@
 {
-  "version": "1.5.19",
-  "updated_at": "2026-12-20T15:00:00Z",
+  "version": "1.5.20",
+  "updated_at": "2026-12-22T18:00:00Z",
   "notes": "ExpensAI data pack v1 — FX rates, merchant aliases, category seeds, and DLT sender mappings. Broadcast-only; no user data is ever sent to this file's host. Bump version on any breaking schema change. v1.4.0: adds Rent, Insurance, Education, Subscriptions, Groceries categories; splits insurer/grocery seeds out of finance_emi/shopping.",
   "fx_rates": {
     "USD": 83.4,
@@ -4187,6 +4187,12 @@
       "merchant": "Mother Dairy",
       "category": "groceries"
     }
+  ],
+  "category_keywords": [
+    { "category": "groceries", "words": ["dairy"] },
+    { "category": "health", "words": ["medicos", "medicose", "chemist", "chemists", "chemis"] },
+    { "category": "transport", "words": ["dmrc", "dmrcqrticket"] },
+    { "category": "food_dining", "words": ["gajak", "mishthan", "misthan"] }
   ],
   "balance_enquiry": [
     {"bank": "State Bank of India", "match": ["state bank of india", "sbi"], "number": "09223766666", "register_number": "917208933148", "register_text": "REG "},
