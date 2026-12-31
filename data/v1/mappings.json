@@ -1,6 +1,6 @@
 {
-  "version": "1.5.21",
-  "updated_at": "2026-12-25T18:00:00Z",
+  "version": "1.5.24",
+  "updated_at": "2027-01-01T12:00:00Z",
   "notes": "ExpensAI data pack v1 — FX rates, merchant aliases, category seeds, and DLT sender mappings. Broadcast-only; no user data is ever sent to this file's host. Bump version on any breaking schema change. v1.4.0: adds Rent, Insurance, Education, Subscriptions, Groceries categories; splits insurer/grocery seeds out of finance_emi/shopping.",
   "fx_rates": {
     "USD": 83.4,
@@ -4202,13 +4202,674 @@
     {
       "merchant": "Urbanclap",
       "category": "maid"
+    },
+    {
+      "merchant": "Seven Fries",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Keventers",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Barbeque Nation",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Dalgrak",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Franks Hot Dogs",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Costa Coffee",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Kenangan Coffee",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Frozen Fun",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Indus Flavour",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Themis Barbecue",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Youmee",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "In The Punjab",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Pizza Express",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Zambar",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Cafe Delhi Heights",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Punjab Grill",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Spezia Bistro",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "CoCoIchibanya",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Blue Tokai",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Chili's",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "The Beer Cafe",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Beer Cafe",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Laduree",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Breakin Brew",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Gola Sizzlers",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "BreadTalk",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Barista",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Nando's",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "TGIF",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "TGI Fridays",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Taco Bell",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Jamie Oliver",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Wow Momo",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Sagar Ratna",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Mamagoto",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Haagen-Dazs",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Mocha Avenue",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "The Chocolate Room",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Chocolate Room",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Krispy Kreme",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Belgian Waffle",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Kings Kulfi",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Koolchaas",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Kake Di Hatti",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Burger Singh",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Moti Mahal",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Gelato Vinto",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Dolce & Gabbana",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Dolce and Gabbana",
+      "category": "shopping"
+    },
+    {
+      "merchant": "L'Occitane",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Massimo Dutti",
+      "category": "shopping"
+    },
+    {
+      "merchant": "AK-OK",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Tarun Tahiliani",
+      "category": "shopping"
+    },
+    {
+      "merchant": "La Martina",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Artyfied Creations",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Gadget Zone",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Aaree",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Marks and Spencer",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Onitsuka Tiger",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Gant",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Victoria's Secret",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Chanel",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Dior",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Tissot",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Ethos",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Nars",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Kapoor Watch",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Armani Exchange",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Brooks Brothers",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Hunkemoller",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Swarovski",
+      "category": "shopping"
+    },
+    {
+      "merchant": "United Colors of Benetton",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Benetton",
+      "category": "shopping"
+    },
+    {
+      "merchant": "The Collective",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Polo Ralph Lauren",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Ralph Lauren",
+      "category": "shopping"
+    },
+    {
+      "merchant": "MAC Cosmetics",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Oma Living",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Clinique",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Tira",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Basanti Kapde Aur Koffee",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Estee Lauder",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Bath & Body Works",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Bath and Body Works",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Dyson",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Ted Baker",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Stitch Stories",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Hackett London",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Steve Madden",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Hugo Boss",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Birkenstock",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Under Armour",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Style Island",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Lego",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Oud Arabia",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Om Book Shop",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Lladro",
+      "category": "shopping"
+    },
+    {
+      "merchant": "West Elm",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Home Center",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Nespresso",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Pure Home and Living",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Pure Home + Living",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Shantanu & Nikhil",
+      "category": "shopping"
+    },
+    {
+      "merchant": "JJ Valaya",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Masaba",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Anita Dongre",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Tumi",
+      "category": "shopping"
+    },
+    {
+      "merchant": "World of Watches",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Sony",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Aptronix",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Lenovo",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Samsonite",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Nicobar",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Mulmul",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Jaypore",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Taneira",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Accessorize",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Suvasa",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Celio",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Bluorng",
+      "category": "shopping"
+    },
+    {
+      "merchant": "The Raymond Shop",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Raymond Shop",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Panna Sarees",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Mohanlal Sons",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Cover Story",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Kazo",
+      "category": "shopping"
+    },
+    {
+      "merchant": "House of Fett",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Go Colors",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Ramaya Home",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Uchaan Arts",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Jewelbox",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Isharya",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Yousta",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Sunglass Hut",
+      "category": "shopping"
+    },
+    {
+      "merchant": "LensCrafters",
+      "category": "shopping"
+    },
+    {
+      "merchant": "GKB Opticals",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Bose",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Saundh",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Sabhyata",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Delsey",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Iconic Kids",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Mi Arcus",
+      "category": "shopping"
+    },
+    {
+      "merchant": "One Friday",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Kateoscar",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Rosso Brunello",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Atun",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Ecco",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Dshoe Lounge",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Venus Steps",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Inc.5",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Letoes",
+      "category": "shopping"
+    },
+    {
+      "merchant": "World of Titan",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Toy Factory",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Osim",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Konfo",
+      "category": "shopping"
+    },
+    {
+      "merchant": "Daryaganj",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Bateel",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Royce Chocolate",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Ben's Cookies",
+      "category": "food_dining"
+    },
+    {
+      "merchant": "Timezone",
+      "category": "entertainment"
+    },
+    {
+      "merchant": "Fun City",
+      "category": "entertainment"
+    },
+    {
+      "merchant": "Playtown",
+      "category": "entertainment"
+    },
+    {
+      "merchant": "iSkate",
+      "category": "entertainment"
+    },
+    {
+      "merchant": "I Dig History",
+      "category": "entertainment"
+    },
+    {
+      "merchant": "PVR Cinemas",
+      "category": "entertainment"
     }
   ],
   "category_keywords": [
     { "category": "groceries", "words": ["dairy"] },
     { "category": "health", "words": ["medicos", "medicose", "chemist", "chemists", "chemis"] },
-    { "category": "transport", "words": ["dmrc", "dmrcqrticket"] },
-    { "category": "food_dining", "words": ["gajak", "mishthan", "misthan"] }
+    { "category": "transport", "words": ["dmrc", "dmrcqrticket", "automobile", "automobiles"] },
+    { "category": "food_dining", "words": ["gajak", "mishthan", "misthan", "sweet"] },
+    { "category": "education", "words": ["school", "*school"] }
   ],
   "balance_enquiry": [
     {"bank": "State Bank of India", "match": ["state bank of india", "sbi"], "number": "09223766666", "register_number": "917208933148", "register_text": "REG "},
