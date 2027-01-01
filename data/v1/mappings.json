@@ -1,6 +1,6 @@
 {
-  "version": "1.5.25",
-  "updated_at": "2027-01-01T18:00:00Z",
+  "version": "1.5.26",
+  "updated_at": "2027-01-01T20:00:00Z",
   "notes": "ExpensAI data pack v1 — FX rates, merchant aliases, category seeds, and DLT sender mappings. Broadcast-only; no user data is ever sent to this file's host. Bump version on any breaking schema change. v1.4.0: adds Rent, Insurance, Education, Subscriptions, Groceries categories; splits insurer/grocery seeds out of finance_emi/shopping.",
   "fx_rates": {
     "USD": 83.4,
@@ -4998,5 +4998,12 @@
       ]
     }
   ],
-  "reading_rules": []
+  "reading_rules": [
+    {
+      "id": "canara-balance-inr-dot",
+      "type": "balance",
+      "pattern": "Available bal\\. as on[\\s\\S]{0,40}?(?<account>X{2,}\\d{3,})\\s+INR\\.\\s*(?<amount>[0-9][0-9,]*(?:\\.\\d{1,2})?)",
+      "example": "Available bal. as on \n01/01/2027 12:21:04 PM\nXXX4827 INR. 2,610.58\n-Canara Bank"
+    }
+  ]
 }
