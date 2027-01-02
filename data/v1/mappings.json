@@ -1,6 +1,6 @@
 {
-  "version": "1.5.27",
-  "updated_at": "2027-01-01T23:00:00Z",
+  "version": "1.5.28",
+  "updated_at": "2027-01-02T20:00:00Z",
   "notes": "ExpensAI data pack v1 — FX rates, merchant aliases, category seeds, and DLT sender mappings. Broadcast-only; no user data is ever sent to this file's host. Bump version on any breaking schema change. v1.4.0: adds Rent, Insurance, Education, Subscriptions, Groceries categories; splits insurer/grocery seeds out of finance_emi/shopping.",
   "fx_rates": {
     "USD": 83.4,
@@ -632,6 +632,10 @@
     {
       "pattern": "bajajfinserv",
       "canonical": "Bajaj Finserv"
+    },
+    {
+      "pattern": "bajajfinanc",
+      "canonical": "Bajaj Finance"
     },
     {
       "pattern": "bajajfinance",
